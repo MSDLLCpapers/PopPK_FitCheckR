@@ -46,7 +46,7 @@ app_server <- function(input, output, session) {
       threshold    <- 0.2
       tagList(
         lapply(identifiers, function(identifier) {
-          distances      <- stringdist(identifier, data_columns, method = "jw")
+          distances      <- stringdist(identifier, data_columns, method = "jw", p = 0.1) # Winkler prefix weight
           exact_matches  <- data_columns[distances == 0]
           close_matches  <- data_columns[distances < threshold]
           default_selection <- if (length(exact_matches) > 0) {
