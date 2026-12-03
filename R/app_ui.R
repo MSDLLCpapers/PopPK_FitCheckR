@@ -220,8 +220,7 @@ ui_instructions <- function() {
                   by default. This determines whether filter controls appear as a numeric range or a value selector.
                   Override any assignment in <strong>Data Standardization &gt; Variable Type</strong> if needed.</li>
               <li><strong>Column name auto-matching:</strong> The Column Name mapping uses Jaro-Winkler
-                  string similarity to suggest matches (e.g., <code>ipred</code> may match to
-                  <code>IPRED</code>). Always verify all mappings before proceeding to GOF Plots.</li>
+                  string similarity to suggest matches. Always verify all mappings before proceeding to GOF Plots.</li>
               <li><strong>Pairwise correlation plots:</strong> All combinations of the selected X and Y
                   axes are plotted simultaneously. Selecting many variables may produce a large grid
                   of plots and slow rendering.</li>
